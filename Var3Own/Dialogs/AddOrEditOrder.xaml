@@ -1,0 +1,54 @@
+﻿<Window x:Class="Var3Own.Dialogs.AddOrEditOrder"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Var3Own.Dialogs"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="AddOrEditOrder" Height="650" Width="700">
+    <Grid>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="30" HorizontalAlignment="Left">
+                <TextBlock Text="asd" x:Name="TitleDialog" FontSize="28" FontWeight="Medium" Margin="0,0,0,15"/>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Номер заказа" Margin="0,0,0,10"/>
+                    <TextBox x:Name="OrderNumberText" Width="180" Height="35"/>
+                </StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Дата заказа" Margin="0,0,0,10"/>
+                    <DatePicker x:Name="OrderDateText"/>
+
+                </StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Дата доставки" Margin="0,0,0,10"/>
+                    <DatePicker x:Name="DeliveryDateText"/>
+
+                </StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Пункт выдачи" Margin="0,0,0,10"/>
+                    <ComboBox x:Name="PickupCombo" DisplayMemberPath="FullAdress"/>
+
+                </StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Клиент" Margin="0,0,0,10"/>
+                    <ComboBox x:Name="ClientCombo" DisplayMemberPath="fullName"/>
+
+                </StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Код получения" Margin="0,0,0,10"/>
+                    <TextBox x:Name="CodeText" Width="180" Height="35"/>
+                </StackPanel>
+                <StackPanel Margin="0,0,0,15">
+                    <TextBlock Text="Статус заказа" Margin="0,0,0,10"/>
+                    <ComboBox x:Name="StatusCombo" DisplayMemberPath="name"/>
+
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,25,0,0">
+                    <Button Content="Сохранить" Width="80" x:Name="AddBtn" Click="AddBtn_Click"/>
+                    <Button Content="Отмена" Width="80" x:Name="CloseBtn" Click="CloseBtn_Click" Margin="20,0,0,0"/>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Window>
